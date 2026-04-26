@@ -1,0 +1,1693 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Best Therapist in Massapequa for Mental Wellness Care</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --primary: #2D5A6E;
+    --primary-light: #3E7A93;
+    --primary-dark: #1A3D4F;
+    --accent: #C8A96E;
+    --accent-light: #E8CFA0;
+    --soft: #F0EBE3;
+    --soft2: #E8DDD0;
+    --white: #FDFAF6;
+    --text: #2C2C2C;
+    --text-muted: #6B7280;
+    --text-light: #9CA3AF;
+    --green: #4A8B6F;
+    --green-light: #6BAA8F;
+    --shadow: 0 4px 24px rgba(45,90,110,0.10);
+    --shadow-lg: 0 12px 48px rgba(45,90,110,0.16);
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--white);
+    color: var(--text);
+    line-height: 1.75;
+    overflow-x: hidden;
+  }
+
+  /* ===== HEADER ===== */
+  header {
+    background: var(--primary-dark);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 16px rgba(0,0,0,0.18);
+  }
+
+  .header-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 32px;
+  }
+
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+  }
+
+  .logo-icon {
+    width: 44px;
+    height: 44px;
+    background: linear-gradient(135deg, var(--accent), var(--accent-light));
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+  }
+
+  .logo-text {
+    font-family: 'Playfair Display', serif;
+    color: var(--white);
+    font-size: 1.25rem;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+    line-height: 1.2;
+  }
+
+  .logo-text span {
+    display: block;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.72rem;
+    color: var(--accent-light);
+    font-weight: 400;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  nav {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+  }
+
+  nav a {
+    color: rgba(255,255,255,0.82);
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 500;
+    letter-spacing: 0.03em;
+    transition: color 0.2s;
+    position: relative;
+  }
+
+  nav a::after {
+    content: '';
+    position: absolute;
+    left: 0; bottom: -3px;
+    width: 0; height: 2px;
+    background: var(--accent);
+    transition: width 0.25s;
+  }
+
+  nav a:hover { color: var(--accent-light); }
+  nav a:hover::after { width: 100%; }
+
+  .nav-cta {
+    background: var(--accent);
+    color: var(--primary-dark) !important;
+    padding: 9px 22px;
+    border-radius: 30px;
+    font-weight: 600 !important;
+    font-size: 0.88rem !important;
+    transition: background 0.2s, transform 0.15s !important;
+  }
+
+  .nav-cta:hover { background: var(--accent-light) !important; transform: translateY(-1px); }
+  .nav-cta::after { display: none !important; }
+
+  /* ===== HERO ===== */
+  .hero {
+    background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 55%, #3E8A6E 100%);
+    padding: 96px 32px 80px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -80px; right: -80px;
+    width: 520px; height: 520px;
+    border-radius: 50%;
+    background: rgba(200,169,110,0.10);
+    pointer-events: none;
+  }
+
+  .hero::after {
+    content: '';
+    position: absolute;
+    bottom: -120px; left: -60px;
+    width: 380px; height: 380px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.04);
+    pointer-events: none;
+  }
+
+  .hero-inner {
+    max-width: 820px;
+    margin: 0 auto;
+    text-align: center;
+    position: relative;
+    z-index: 2;
+    animation: fadeUp 0.9s ease both;
+  }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(28px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(200,169,110,0.18);
+    border: 1px solid rgba(200,169,110,0.35);
+    color: var(--accent-light);
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 6px 18px;
+    border-radius: 30px;
+    margin-bottom: 28px;
+  }
+
+  .hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2.2rem, 5vw, 3.5rem);
+    color: var(--white);
+    line-height: 1.18;
+    margin-bottom: 24px;
+    font-weight: 700;
+  }
+
+  .hero h1 em {
+    color: var(--accent-light);
+    font-style: italic;
+  }
+
+  .hero-desc {
+    font-size: 1.08rem;
+    color: rgba(255,255,255,0.82);
+    max-width: 620px;
+    margin: 0 auto 40px;
+    line-height: 1.8;
+  }
+
+  .hero-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: var(--accent);
+    color: var(--primary-dark);
+    padding: 14px 36px;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 1rem;
+    text-decoration: none;
+    transition: background 0.2s, transform 0.2s, box-shadow 0.2s;
+    box-shadow: 0 4px 20px rgba(200,169,110,0.35);
+  }
+
+  .hero-cta:hover {
+    background: var(--accent-light);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 32px rgba(200,169,110,0.45);
+  }
+
+  /* ===== STATS BAR ===== */
+  .stats-bar {
+    background: var(--soft);
+    border-bottom: 1px solid var(--soft2);
+  }
+
+  .stats-inner {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    gap: 0;
+    padding: 0 32px;
+  }
+
+  .stat-item {
+    flex: 1;
+    text-align: center;
+    padding: 28px 24px;
+    border-right: 1px solid var(--soft2);
+    max-width: 220px;
+  }
+
+  .stat-item:last-child { border-right: none; }
+
+  .stat-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--primary);
+    display: block;
+    line-height: 1;
+    margin-bottom: 4px;
+  }
+
+  .stat-label {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+    font-weight: 500;
+  }
+
+  /* ===== MAIN CONTENT ===== */
+  .container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 32px;
+  }
+
+  /* ===== SECTION STYLES ===== */
+  section { padding: 72px 0; }
+
+  .section-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--primary);
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+  }
+
+  .section-label::before {
+    content: '';
+    width: 24px; height: 2px;
+    background: var(--accent);
+    display: inline-block;
+  }
+
+  h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.7rem, 3vw, 2.4rem);
+    color: var(--primary-dark);
+    line-height: 1.25;
+    margin-bottom: 20px;
+    font-weight: 700;
+  }
+
+  .section-intro {
+    font-size: 1.05rem;
+    color: var(--text-muted);
+    max-width: 620px;
+    margin-bottom: 48px;
+    line-height: 1.8;
+  }
+
+  /* ===== INTRO SECTION ===== */
+  .intro-section {
+    background: var(--white);
+  }
+
+  .intro-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 56px;
+    align-items: center;
+  }
+
+  .intro-content p {
+    font-size: 1.02rem;
+    color: var(--text);
+    margin-bottom: 18px;
+    line-height: 1.85;
+  }
+
+  .intro-content a {
+    color: var(--primary);
+    font-weight: 600;
+    text-decoration: none;
+    border-bottom: 2px solid var(--accent);
+    padding-bottom: 1px;
+    transition: color 0.2s, border-color 0.2s;
+  }
+
+  .intro-content a:hover {
+    color: var(--accent);
+    border-color: var(--primary);
+  }
+
+  .intro-visual {
+    background: linear-gradient(135deg, var(--primary) 0%, var(--green) 100%);
+    border-radius: 24px;
+    padding: 48px 40px;
+    color: white;
+    box-shadow: var(--shadow-lg);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .intro-visual::before {
+    content: '';
+    position: absolute;
+    top: -40px; right: -40px;
+    width: 180px; height: 180px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.06);
+  }
+
+  .intro-visual h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    position: relative;
+  }
+
+  .visual-points {
+    list-style: none;
+    position: relative;
+  }
+
+  .visual-points li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 14px;
+    font-size: 0.95rem;
+    color: rgba(255,255,255,0.88);
+    line-height: 1.5;
+  }
+
+  .visual-points li .icon {
+    width: 22px; height: 22px;
+    background: rgba(200,169,110,0.3);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+
+  /* ===== WHY THERAPY ===== */
+  .why-section {
+    background: var(--soft);
+  }
+
+  .why-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+
+  .why-card {
+    background: var(--white);
+    border-radius: 20px;
+    padding: 36px 30px;
+    box-shadow: var(--shadow);
+    border: 1px solid rgba(45,90,110,0.07);
+    transition: transform 0.25s, box-shadow 0.25s;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .why-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 4px;
+    height: 100%;
+    background: linear-gradient(to bottom, var(--primary), var(--accent));
+    border-radius: 4px 0 0 4px;
+  }
+
+  .why-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+  }
+
+  .why-card-icon {
+    font-size: 2rem;
+    margin-bottom: 16px;
+  }
+
+  .why-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.15rem;
+    color: var(--primary-dark);
+    margin-bottom: 10px;
+    font-weight: 700;
+  }
+
+  .why-card p {
+    font-size: 0.92rem;
+    color: var(--text-muted);
+    line-height: 1.7;
+  }
+
+  /* ===== THERAPY TYPES ===== */
+  .types-section { background: var(--white); }
+
+  .types-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+
+  .type-card {
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    border: 1px solid var(--soft2);
+    transition: transform 0.25s, box-shadow 0.25s;
+  }
+
+  .type-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-lg);
+  }
+
+  .type-card-header {
+    background: linear-gradient(135deg, var(--primary-dark), var(--primary-light));
+    padding: 28px 28px 20px;
+    position: relative;
+  }
+
+  .type-card:nth-child(2) .type-card-header { background: linear-gradient(135deg, var(--green), #2E6B50); }
+  .type-card:nth-child(3) .type-card-header { background: linear-gradient(135deg, #5B4D8A, #7B6DB0); }
+  .type-card:nth-child(4) .type-card-header { background: linear-gradient(135deg, #8A4D2E, #B06B4D); }
+  .type-card:nth-child(5) .type-card-header { background: linear-gradient(135deg, #2E6B72, #4D9BA0); }
+
+  .type-icon {
+    font-size: 2rem;
+    margin-bottom: 10px;
+  }
+
+  .type-card-header h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.1rem;
+    color: white;
+    font-weight: 700;
+  }
+
+  .type-card-body {
+    padding: 22px 28px 28px;
+    background: var(--white);
+  }
+
+  .type-card-body p {
+    font-size: 0.92rem;
+    color: var(--text-muted);
+    line-height: 1.75;
+  }
+
+  /* ===== HOW TO CHOOSE ===== */
+  .choose-section { background: var(--soft); }
+
+  .choose-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 48px;
+    align-items: start;
+  }
+
+  .choose-content h2 { margin-bottom: 24px; }
+
+  .choose-content p {
+    font-size: 1rem;
+    color: var(--text);
+    margin-bottom: 18px;
+    line-height: 1.8;
+  }
+
+  .choose-steps {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .step-item {
+    display: flex;
+    gap: 18px;
+    align-items: flex-start;
+    background: var(--white);
+    border-radius: 16px;
+    padding: 20px 24px;
+    box-shadow: var(--shadow);
+    border: 1px solid rgba(45,90,110,0.06);
+    transition: transform 0.2s;
+  }
+
+  .step-item:hover { transform: translateX(4px); }
+
+  .step-num {
+    width: 38px; height: 38px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--primary), var(--primary-light));
+    color: white;
+    font-size: 0.88rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .step-text h4 {
+    font-size: 0.96rem;
+    font-weight: 700;
+    color: var(--primary-dark);
+    margin-bottom: 4px;
+  }
+
+  .step-text p {
+    font-size: 0.88rem;
+    color: var(--text-muted);
+    line-height: 1.6;
+    margin: 0;
+  }
+
+  /* ===== BENEFITS ===== */
+  .benefits-section { background: var(--primary-dark); }
+
+  .benefits-section h2 { color: white; }
+  .benefits-section .section-label { color: var(--accent-light); }
+
+  .benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+
+  .benefit-item {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.10);
+    border-radius: 16px;
+    padding: 28px 24px;
+    transition: background 0.25s, transform 0.25s;
+  }
+
+  .benefit-item:hover {
+    background: rgba(255,255,255,0.11);
+    transform: translateY(-3px);
+  }
+
+  .benefit-icon {
+    font-size: 1.8rem;
+    margin-bottom: 14px;
+  }
+
+  .benefit-item h4 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1rem;
+    color: var(--accent-light);
+    margin-bottom: 8px;
+    font-weight: 700;
+  }
+
+  .benefit-item p {
+    font-size: 0.88rem;
+    color: rgba(255,255,255,0.70);
+    line-height: 1.65;
+  }
+
+  /* ===== ISSUES TABLE ===== */
+  .issues-section { background: var(--white); }
+
+  .issues-table-wrap {
+    overflow-x: auto;
+    border-radius: 20px;
+    box-shadow: var(--shadow-lg);
+    border: 1px solid var(--soft2);
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+  }
+
+  thead {
+    background: linear-gradient(135deg, var(--primary-dark), var(--primary));
+  }
+
+  thead th {
+    color: white;
+    padding: 18px 28px;
+    text-align: left;
+    font-weight: 700;
+    font-size: 0.88rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+
+  thead th:first-child { border-radius: 0; }
+
+  tbody tr {
+    border-bottom: 1px solid var(--soft2);
+    transition: background 0.15s;
+  }
+
+  tbody tr:last-child { border-bottom: none; }
+  tbody tr:hover { background: var(--soft); }
+
+  td {
+    padding: 18px 28px;
+    color: var(--text);
+    line-height: 1.6;
+  }
+
+  td:first-child {
+    font-weight: 700;
+    color: var(--primary);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .issue-badge {
+    display: inline-block;
+    background: var(--soft);
+    border: 1px solid var(--soft2);
+    border-radius: 8px;
+    padding: 2px 10px;
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: var(--primary);
+  }
+
+  /* ===== FIRST SESSION ===== */
+  .session-section { background: var(--soft); }
+
+  .session-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 48px;
+    align-items: center;
+  }
+
+  .session-content h2 { margin-bottom: 20px; }
+
+  .session-content p {
+    font-size: 1rem;
+    color: var(--text);
+    margin-bottom: 16px;
+    line-height: 1.85;
+  }
+
+  .session-visual {
+    background: white;
+    border-radius: 24px;
+    padding: 40px;
+    box-shadow: var(--shadow-lg);
+  }
+
+  .session-visual h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.2rem;
+    color: var(--primary-dark);
+    margin-bottom: 24px;
+  }
+
+  .checklist {
+    list-style: none;
+  }
+
+  .checklist li {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    margin-bottom: 14px;
+    font-size: 0.93rem;
+    color: var(--text);
+    line-height: 1.55;
+  }
+
+  .checklist li .check {
+    width: 22px; height: 22px;
+    background: linear-gradient(135deg, var(--primary), var(--green));
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 11px;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+
+  /* ===== COST SECTION ===== */
+  .cost-section { background: var(--white); }
+
+  .cost-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-top: 12px;
+  }
+
+  .cost-card {
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    border: 1px solid var(--soft2);
+    transition: transform 0.25s, box-shadow 0.25s;
+  }
+
+  .cost-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-lg);
+  }
+
+  .cost-card-header {
+    background: var(--primary);
+    padding: 24px 28px 18px;
+    text-align: center;
+  }
+
+  .cost-card:nth-child(2) .cost-card-header { background: var(--green); }
+  .cost-card:nth-child(3) .cost-card-header { background: var(--primary-dark); }
+
+  .cost-card-header h3 {
+    font-family: 'Playfair Display', serif;
+    color: white;
+    font-size: 1.1rem;
+    margin-bottom: 6px;
+  }
+
+  .cost-icon { font-size: 2rem; margin-bottom: 8px; }
+
+  .cost-card-body {
+    padding: 24px 28px;
+    background: var(--white);
+  }
+
+  .cost-card-body p {
+    font-size: 0.92rem;
+    color: var(--text-muted);
+    line-height: 1.75;
+  }
+
+  /* ===== ONLINE VS IN-PERSON ===== */
+  .compare-section { background: var(--soft); }
+
+  .compare-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 28px;
+  }
+
+  .compare-card {
+    background: var(--white);
+    border-radius: 22px;
+    padding: 36px 32px;
+    box-shadow: var(--shadow);
+    border: 2px solid transparent;
+    transition: border-color 0.2s, transform 0.2s;
+  }
+
+  .compare-card:hover {
+    border-color: var(--accent);
+    transform: translateY(-3px);
+  }
+
+  .compare-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.25rem;
+    color: var(--primary-dark);
+    margin-bottom: 6px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .compare-card p {
+    font-size: 0.95rem;
+    color: var(--text-muted);
+    margin-bottom: 20px;
+    line-height: 1.75;
+  }
+
+  .compare-list {
+    list-style: none;
+  }
+
+  .compare-list li {
+    font-size: 0.9rem;
+    color: var(--text);
+    padding: 8px 0;
+    border-bottom: 1px solid var(--soft2);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .compare-list li:last-child { border-bottom: none; }
+
+  .compare-list .dot {
+    width: 8px; height: 8px;
+    border-radius: 50%;
+    background: var(--accent);
+    flex-shrink: 0;
+  }
+
+  /* ===== SIGNS SECTION ===== */
+  .signs-section { background: var(--white); }
+
+  .signs-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .sign-item {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+    background: var(--soft);
+    border-radius: 16px;
+    padding: 22px 24px;
+    border: 1px solid var(--soft2);
+    transition: box-shadow 0.2s, transform 0.2s;
+  }
+
+  .sign-item:hover {
+    box-shadow: var(--shadow);
+    transform: translateY(-2px);
+  }
+
+  .sign-icon {
+    font-size: 1.6rem;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+
+  .sign-text h4 {
+    font-size: 0.96rem;
+    font-weight: 700;
+    color: var(--primary-dark);
+    margin-bottom: 4px;
+  }
+
+  .sign-text p {
+    font-size: 0.88rem;
+    color: var(--text-muted);
+    line-height: 1.6;
+  }
+
+  /* ===== CTA BANNER ===== */
+  .cta-banner {
+    background: linear-gradient(135deg, var(--primary-dark) 0%, var(--green) 100%);
+    padding: 72px 32px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .cta-banner::before {
+    content: '';
+    position: absolute;
+    top: -100px; left: -100px;
+    width: 400px; height: 400px;
+    border-radius: 50%;
+    background: rgba(200,169,110,0.08);
+  }
+
+  .cta-banner::after {
+    content: '';
+    position: absolute;
+    bottom: -80px; right: -80px;
+    width: 300px; height: 300px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.04);
+  }
+
+  .cta-banner-inner { position: relative; z-index: 2; }
+
+  .cta-banner h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+    color: white;
+    margin-bottom: 16px;
+  }
+
+  .cta-banner p {
+    font-size: 1.05rem;
+    color: rgba(255,255,255,0.80);
+    max-width: 560px;
+    margin: 0 auto 36px;
+    line-height: 1.75;
+  }
+
+  .cta-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: var(--accent);
+    color: var(--primary-dark);
+    padding: 15px 40px;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 1rem;
+    text-decoration: none;
+    box-shadow: 0 6px 24px rgba(200,169,110,0.35);
+    transition: background 0.2s, transform 0.2s, box-shadow 0.2s;
+  }
+
+  .cta-btn:hover {
+    background: var(--accent-light);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 36px rgba(200,169,110,0.45);
+  }
+
+  /* ===== CONCLUSION ===== */
+  .conclusion-section { background: var(--white); }
+
+  .conclusion-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 56px;
+    align-items: start;
+  }
+
+  .conclusion-content h2 { margin-bottom: 20px; }
+
+  .conclusion-content p {
+    font-size: 1.02rem;
+    color: var(--text);
+    margin-bottom: 18px;
+    line-height: 1.85;
+  }
+
+  .conclusion-aside {
+    background: var(--soft);
+    border-radius: 20px;
+    padding: 32px 28px;
+    border: 1px solid var(--soft2);
+    position: sticky;
+    top: 100px;
+  }
+
+  .conclusion-aside h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.1rem;
+    color: var(--primary-dark);
+    margin-bottom: 16px;
+  }
+
+  .aside-list {
+    list-style: none;
+  }
+
+  .aside-list li {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    font-size: 0.9rem;
+    color: var(--text);
+    padding: 9px 0;
+    border-bottom: 1px solid var(--soft2);
+    line-height: 1.5;
+  }
+
+  .aside-list li:last-child { border-bottom: none; }
+
+  .aside-list .arrow {
+    color: var(--primary);
+    font-weight: 700;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+
+  /* ===== FOOTER ===== */
+  footer {
+    background: var(--primary-dark);
+    padding: 56px 32px 28px;
+    color: rgba(255,255,255,0.75);
+  }
+
+  .footer-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .footer-top {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 48px;
+    margin-bottom: 48px;
+    padding-bottom: 40px;
+    border-bottom: 1px solid rgba(255,255,255,0.10);
+  }
+
+  .footer-brand h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.3rem;
+    color: white;
+    margin-bottom: 12px;
+  }
+
+  .footer-brand p {
+    font-size: 0.88rem;
+    line-height: 1.75;
+    color: rgba(255,255,255,0.65);
+    max-width: 300px;
+  }
+
+  .footer-col h4 {
+    color: var(--accent-light);
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.10em;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+  }
+
+  .footer-col ul { list-style: none; }
+
+  .footer-col ul li {
+    margin-bottom: 9px;
+  }
+
+  .footer-col ul li a {
+    color: rgba(255,255,255,0.65);
+    text-decoration: none;
+    font-size: 0.88rem;
+    transition: color 0.2s;
+  }
+
+  .footer-col ul li a:hover { color: var(--accent-light); }
+
+  .footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .footer-bottom p {
+    font-size: 0.82rem;
+    color: rgba(255,255,255,0.45);
+  }
+
+  .footer-bottom a {
+    color: var(--accent-light);
+    text-decoration: none;
+  }
+
+  .footer-bottom a:hover { text-decoration: underline; }
+
+  .footer-links {
+    display: flex;
+    gap: 24px;
+  }
+
+  .footer-links a {
+    font-size: 0.82rem;
+    color: rgba(255,255,255,0.50);
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+
+  .footer-links a:hover { color: var(--accent-light); }
+
+  /* ===== INLINE LINK STYLE ===== */
+  .content-link {
+    color: var(--primary);
+    font-weight: 600;
+    text-decoration: none;
+    border-bottom: 2px solid var(--accent);
+    padding-bottom: 1px;
+    transition: color 0.2s, border-color 0.2s;
+  }
+
+  .content-link:hover {
+    color: var(--accent);
+    border-color: var(--primary);
+  }
+
+  /* ===== RESPONSIVE ===== */
+  @media (max-width: 900px) {
+    .intro-grid,
+    .choose-grid,
+    .session-grid,
+    .compare-grid,
+    .conclusion-grid { grid-template-columns: 1fr; }
+    .types-grid,
+    .why-cards,
+    .benefits-grid,
+    .cost-grid { grid-template-columns: repeat(2, 1fr); }
+    .signs-grid { grid-template-columns: 1fr; }
+    .stats-inner { flex-wrap: wrap; }
+    .stat-item { border-right: none; border-bottom: 1px solid var(--soft2); max-width: 100%; }
+    .footer-top { grid-template-columns: 1fr; gap: 32px; }
+    nav { display: none; }
+  }
+
+  @media (max-width: 600px) {
+    .types-grid,
+    .why-cards,
+    .benefits-grid,
+    .cost-grid { grid-template-columns: 1fr; }
+    .header-inner { padding: 16px 20px; }
+    .container { padding: 0 20px; }
+    section { padding: 48px 0; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header>
+  <div class="header-inner">
+    <a href="#" class="logo">
+      <div class="logo-icon">🌿</div>
+      <div class="logo-text">
+        MindCare Massapequa
+        <span>Mental Wellness Center</span>
+      </div>
+    </a>
+    <nav>
+      <a href="#why-therapy">Why Therapy</a>
+      <a href="#therapy-types">Services</a>
+      <a href="#issues">Issues We Help</a>
+      <a href="#first-session">First Session</a>
+      <a href="#contact" class="nav-cta">Book Consultation</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-badge">🏡 Serving Massapequa, NY</div>
+    <h1>Best Therapist in Massapequa for <em>Mental Wellness</em> Care</h1>
+    <p class="hero-desc">
+      Find professional, compassionate therapy services in Massapequa. Whether you're facing anxiety, relationship issues, depression, or simply seeking personal growth — we're here to help you thrive.
+    </p>
+    <a href="https://marialeenmartorella.com/" class="hero-cta">
+      Book Your Free Consultation →
+    </a>
+  </div>
+</section>
+
+<!-- ===== STATS BAR ===== -->
+<div class="stats-bar">
+  <div class="stats-inner">
+    <div class="stat-item">
+      <span class="stat-num">500+</span>
+      <span class="stat-label">Clients Helped</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num">15+</span>
+      <span class="stat-label">Years Experience</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num">5</span>
+      <span class="stat-label">Therapy Modalities</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num">98%</span>
+      <span class="stat-label">Client Satisfaction</span>
+    </div>
+  </div>
+</div>
+
+<!-- ===== INTRODUCTION ===== -->
+<section class="intro-section" id="intro">
+  <div class="container">
+    <div class="intro-grid">
+      <div class="intro-content">
+        <div class="section-label">Introduction</div>
+        <h2>Your Journey to Mental Wellness Begins Here</h2>
+        <p>
+          Finding the right therapist is an important step toward improving your mental health and overall well-being. In a place like Massapequa, where life moves quickly and daily stress can build up over time, having access to professional therapy services can make a real difference. Whether someone is dealing with anxiety, relationship issues, depression, or simply looking for personal growth, a qualified <a href="https://marialeenmartorella.com/" class="content-link">Therapist in Massapequa</a> can provide the right guidance and support.
+        </p>
+        <p>
+          Therapy is not only for people facing serious challenges. It is also for those who want to understand themselves better, improve communication skills, and live a more balanced life. In this guide, you will learn everything about choosing the best therapist in Massapequa, the types of therapy available, and how to get started with confidence.
+        </p>
+      </div>
+      <div class="intro-visual">
+        <h3>Why Choose Professional Therapy?</h3>
+        <ul class="visual-points">
+          <li><div class="icon">✓</div> Safe & confidential environment</li>
+          <li><div class="icon">✓</div> Evidence-based therapeutic approaches</li>
+          <li><div class="icon">✓</div> Personalized care for your unique needs</li>
+          <li><div class="icon">✓</div> Both in-person & online sessions available</li>
+          <li><div class="icon">✓</div> Flexible scheduling & pricing options</li>
+          <li><div class="icon">✓</div> Licensed, experienced professionals</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== WHY THERAPY ===== -->
+<section class="why-section" id="why-therapy">
+  <div class="container">
+    <div class="section-label">Why It Matters</div>
+    <h2>Why Therapy is Important</h2>
+    <p class="section-intro">Mental health plays a major role in how people think, feel, and behave in daily life. Ignoring emotional struggles can lead to long-term problems, affecting relationships, work performance, and physical health.</p>
+    <div class="why-cards">
+      <div class="why-card">
+        <div class="why-card-icon">🧠</div>
+        <h3>Mental Clarity</h3>
+        <p>A therapist helps individuals explore their thoughts, identify patterns, and develop healthier ways to cope with life's challenges and everyday pressures.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-card-icon">🛡️</div>
+        <h3>Safe Space</h3>
+        <p>Therapy provides a safe and confidential environment where people can express themselves without judgment — bringing a sense of relief and clarity.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-card-icon">💡</div>
+        <h3>Personal Growth</h3>
+        <p>In Massapequa, many individuals now prioritize mental health just like physical health — using therapy as a tool for self-discovery and growth.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== THERAPY TYPES ===== -->
+<section class="types-section" id="therapy-types">
+  <div class="container">
+    <div class="section-label">Our Services</div>
+    <h2>Types of Therapy Available in Massapequa</h2>
+    <p class="section-intro">Different people have different needs, and therapy is not one-size-fits-all. In Massapequa, therapists offer a wide range of services tailored to individual situations.</p>
+    <div class="types-grid">
+      <div class="type-card">
+        <div class="type-card-header">
+          <div class="type-icon">🧍</div>
+          <h3>Individual Therapy</h3>
+        </div>
+        <div class="type-card-body">
+          <p>This type of therapy focuses on one person working directly with a therapist. It is ideal for managing stress, anxiety, depression, or personal development.</p>
+        </div>
+      </div>
+      <div class="type-card">
+        <div class="type-card-header">
+          <div class="type-icon">💑</div>
+          <h3>Couples Therapy</h3>
+        </div>
+        <div class="type-card-body">
+          <p>Couples therapy helps partners improve communication, resolve conflicts, and strengthen their relationship. It is useful for both struggling and healthy relationships.</p>
+        </div>
+      </div>
+      <div class="type-card">
+        <div class="type-card-header">
+          <div class="type-icon">👨‍👩‍👧</div>
+          <h3>Family Therapy</h3>
+        </div>
+        <div class="type-card-body">
+          <p>Family therapy addresses issues within the family system. It helps improve understanding and communication among family members for a healthier dynamic.</p>
+        </div>
+      </div>
+      <div class="type-card">
+        <div class="type-card-header">
+          <div class="type-icon">🧩</div>
+          <h3>Cognitive Behavioral Therapy (CBT)</h3>
+        </div>
+        <div class="type-card-body">
+          <p>CBT is one of the most popular and effective approaches. It focuses on identifying negative thinking patterns and replacing them with healthier, more balanced ones.</p>
+        </div>
+      </div>
+      <div class="type-card">
+        <div class="type-card-header">
+          <div class="type-icon">💻</div>
+          <h3>Online Therapy</h3>
+        </div>
+        <div class="type-card-body">
+          <p>With the rise of digital platforms, many therapists in Massapequa now offer online sessions. This option is convenient for those with busy schedules or limited mobility.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== HOW TO CHOOSE ===== -->
+<section class="choose-section" id="choose">
+  <div class="container">
+    <div class="choose-grid">
+      <div class="choose-content">
+        <div class="section-label">Guidance</div>
+        <h2>How to Choose the Right Therapist</h2>
+        <p>Choosing a therapist can feel overwhelming, but focusing on a few key factors can make the process easier. Here are the most important things to consider when searching for the right professional match.</p>
+        <p>Comfort level is equally important. A person should feel safe and understood during sessions. If there is no connection, therapy may not be as effective. It is always okay to try a few sessions and then decide. Understanding what therapy approach works best for you is also essential.</p>
+      </div>
+      <div class="choose-steps">
+        <div class="step-item">
+          <div class="step-num">01</div>
+          <div class="step-text">
+            <h4>Check Experience & Credentials</h4>
+            <p>A therapist with years of experience in dealing with specific issues will be more effective. Qualifications and certifications ensure professional training.</p>
+          </div>
+        </div>
+        <div class="step-item">
+          <div class="step-num">02</div>
+          <div class="step-text">
+            <h4>Evaluate Comfort Level</h4>
+            <p>You should feel safe and understood during sessions. A strong personal connection is key to effective therapy outcomes.</p>
+          </div>
+        </div>
+        <div class="step-item">
+          <div class="step-num">03</div>
+          <div class="step-text">
+            <h4>Understand the Therapy Approach</h4>
+            <p>Some therapists focus on structured methods like CBT, while others use more open-ended techniques. Know what fits your personality.</p>
+          </div>
+        </div>
+        <div class="step-item">
+          <div class="step-num">04</div>
+          <div class="step-text">
+            <h4>Try a Few Sessions First</h4>
+            <p>It is always okay to try a few sessions before committing. Therapy is a gradual process, and the right fit matters most.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== BENEFITS ===== -->
+<section class="benefits-section" id="benefits">
+  <div class="container">
+    <div class="section-label">Benefits</div>
+    <h2>Key Benefits of Seeing a Therapist</h2>
+    <p class="section-intro" style="color:rgba(255,255,255,0.70)">Therapy offers many long-term benefits that go beyond just solving immediate problems. These benefits make therapy a valuable investment in your life.</p>
+    <div class="benefits-grid">
+      <div class="benefit-item">
+        <div class="benefit-icon">😌</div>
+        <h4>Stress & Anxiety Management</h4>
+        <p>Learn practical tools and coping strategies to effectively manage stress, anxiety, and overwhelming feelings in daily life.</p>
+      </div>
+      <div class="benefit-item">
+        <div class="benefit-icon">🗣️</div>
+        <h4>Better Communication Skills</h4>
+        <p>Improve how you express yourself, listen actively, and resolve conflicts — both personally and professionally.</p>
+      </div>
+      <div class="benefit-item">
+        <div class="benefit-icon">🔍</div>
+        <h4>Self-Awareness & Confidence</h4>
+        <p>Build deeper self-understanding and confidence to make better decisions and navigate life's challenges with clarity.</p>
+      </div>
+      <div class="benefit-item">
+        <div class="benefit-icon">🧰</div>
+        <h4>Tools for Difficult Situations</h4>
+        <p>Gain practical strategies and healthy coping mechanisms to handle difficult situations, setbacks, and life transitions.</p>
+      </div>
+      <div class="benefit-item">
+        <div class="benefit-icon">🌱</div>
+        <h4>Personal Growth</h4>
+        <p>Encourages continuous personal development, emotional balance, and a deeper understanding of your values and goals.</p>
+      </div>
+      <div class="benefit-item">
+        <div class="benefit-icon">❤️</div>
+        <h4>Healthier Relationships</h4>
+        <p>Develop stronger, more fulfilling relationships by understanding yourself and others better through therapeutic guidance.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ISSUES TABLE ===== -->
+<section class="issues-section" id="issues">
+  <div class="container">
+    <div class="section-label">What We Address</div>
+    <h2>Common Issues Therapists Help With</h2>
+    <p class="section-intro">People seek therapy for various reasons. Some of the most common issues addressed by therapists in Massapequa include emotional struggles, behavioral challenges, and life transitions.</p>
+    <div class="issues-table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Issue Type</th>
+            <th>Description</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="issue-badge">Anxiety</span></td>
+            <td>Constant worry, fear, and overthinking affecting daily life and overall functioning</td>
+          </tr>
+          <tr>
+            <td><span class="issue-badge">Depression</span></td>
+            <td>Persistent sadness, lack of motivation, and low energy impacting daily activities</td>
+          </tr>
+          <tr>
+            <td><span class="issue-badge">Relationship Issues</span></td>
+            <td>Communication problems, trust issues, and unresolved conflicts with partners or family</td>
+          </tr>
+          <tr>
+            <td><span class="issue-badge">Stress Management</span></td>
+            <td>Difficulty handling work or personal pressure leading to burnout and overwhelm</td>
+          </tr>
+          <tr>
+            <td><span class="issue-badge">Trauma</span></td>
+            <td>Emotional impact from past experiences that affect current behaviors and feelings</td>
+          </tr>
+          <tr>
+            <td><span class="issue-badge">Self-Esteem</span></td>
+            <td>Lack of confidence and negative self-image that limit personal and professional growth</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FIRST SESSION ===== -->
+<section class="session-section" id="first-session">
+  <div class="container">
+    <div class="session-grid">
+      <div class="session-content">
+        <div class="section-label">Getting Started</div>
+        <h2>What to Expect in Your First Session</h2>
+        <p>The first therapy session is usually about understanding your needs and goals. The therapist may ask questions about your background, current challenges, and what you hope to achieve through therapy.</p>
+        <p>There is no pressure to share everything immediately. Therapy is a gradual process, and trust builds over time. The first session also gives you a chance to evaluate whether the therapist is the right fit for you.</p>
+        <p>Many people feel nervous before their first session — that is completely normal. Come as you are, with an open mind, and let the conversation guide you.</p>
+      </div>
+      <div class="session-visual">
+        <h3>Your First Session Checklist</h3>
+        <ul class="checklist">
+          <li><div class="check">✓</div> Introduction & rapport building with your therapist</li>
+          <li><div class="check">✓</div> Discussion of your background and life history</li>
+          <li><div class="check">✓</div> Identifying your main concerns and goals</li>
+          <li><div class="check">✓</div> Understanding the therapy approach being used</li>
+          <li><div class="check">✓</div> Setting expectations for ongoing sessions</li>
+          <li><div class="check">✓</div> Evaluating your comfort level with the therapist</li>
+          <li><div class="check">✓</div> Discussing session frequency and scheduling</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== COST ===== -->
+<section class="cost-section" id="cost">
+  <div class="container">
+    <div class="section-label">Pricing & Access</div>
+    <h2>Cost of Therapy in Massapequa</h2>
+    <p class="section-intro">The cost of therapy can vary depending on the therapist's experience, location, and type of session. Investing in therapy should be seen as investing in your mental and emotional health.</p>
+    <div class="cost-grid">
+      <div class="cost-card">
+        <div class="cost-card-header">
+          <div class="cost-icon">🏥</div>
+          <h3>Insurance Coverage</h3>
+        </div>
+        <div class="cost-card-body">
+          <p>Some therapists in Massapequa accept insurance plans. Check with your provider to understand your mental health benefits and coverage options.</p>
+        </div>
+      </div>
+      <div class="cost-card">
+        <div class="cost-card-header">
+          <div class="cost-icon">📊</div>
+          <h3>Sliding Scale Fees</h3>
+        </div>
+        <div class="cost-card-body">
+          <p>Many professionals offer flexible pricing or sliding scale fees based on income, making therapy accessible to everyone regardless of financial situation.</p>
+        </div>
+      </div>
+      <div class="cost-card">
+        <div class="cost-card-header">
+          <div class="cost-icon">💻</div>
+          <h3>Online Affordability</h3>
+        </div>
+        <div class="cost-card-body">
+          <p>Online therapy options may be more affordable compared to in-person sessions, offering a budget-friendly way to access quality mental health care.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== COMPARE ===== -->
+<section class="compare-section" id="compare">
+  <div class="container">
+    <div class="section-label">Your Options</div>
+    <h2>Online vs In-Person Therapy</h2>
+    <p class="section-intro">Both online and in-person therapy have their advantages. In Massapequa, many therapists now provide both options to suit different lifestyles and needs.</p>
+    <div class="compare-grid">
+      <div class="compare-card">
+        <h3>🏢 In-Person Therapy</h3>
+        <p>In-person therapy allows face-to-face interaction, which can build a stronger personal connection and more immersive therapeutic environment.</p>
+        <ul class="compare-list">
+          <li><div class="dot"></div> Stronger non-verbal communication</li>
+          <li><div class="dot"></div> More immersive, focused environment</li>
+          <li><div class="dot"></div> Builds deeper therapeutic rapport</li>
+          <li><div class="dot"></div> Ideal for complex trauma or crisis work</li>
+          <li><div class="dot"></div> Access to physical therapeutic tools</li>
+        </ul>
+      </div>
+      <div class="compare-card">
+        <h3>💻 Online Therapy</h3>
+        <p>Online therapy offers convenience, flexibility, and privacy — an excellent option for people with busy schedules or those who prefer remote access.</p>
+        <ul class="compare-list">
+          <li><div class="dot"></div> No commute required</li>
+          <li><div class="dot"></div> Access from anywhere, any device</li>
+          <li><div class="dot"></div> Often more affordable pricing</li>
+          <li><div class="dot"></div> Comfortable, familiar environment</li>
+          <li><div class="dot"></div> Flexible scheduling options</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SIGNS ===== -->
+<section class="signs-section" id="signs">
+  <div class="container">
+    <div class="section-label">Self-Assessment</div>
+    <h2>Signs You Should See a Therapist</h2>
+    <p class="section-intro">Sometimes it is difficult to know when to seek help. However, certain signs indicate that therapy might be beneficial — don't wait until things feel unmanageable.</p>
+    <div class="signs-grid">
+      <div class="sign-item">
+        <div class="sign-icon">😓</div>
+        <div class="sign-text">
+          <h4>Feeling Constantly Overwhelmed</h4>
+          <p>Feeling overwhelmed for long periods is a clear indicator that professional support could help you regain balance and stability.</p>
+        </div>
+      </div>
+      <div class="sign-item">
+        <div class="sign-icon">💔</div>
+        <div class="sign-text">
+          <h4>Struggling with Relationships</h4>
+          <p>Ongoing conflicts, communication breakdowns, or recurring patterns in relationships are signs therapy can make a real difference.</p>
+        </div>
+      </div>
+      <div class="sign-item">
+        <div class="sign-icon">⚡</div>
+        <div class="sign-text">
+          <h4>Constant Stress & Tension</h4>
+          <p>Experiencing constant stress that doesn't resolve on its own can lead to burnout, health issues, and emotional exhaustion over time.</p>
+        </div>
+      </div>
+      <div class="sign-item">
+        <div class="sign-icon">😶</div>
+        <div class="sign-text">
+          <h4>Loss of Interest in Daily Activities</h4>
+          <p>Losing interest in hobbies, work, or social activities you once enjoyed is a significant sign that professional help would be beneficial.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA BANNER ===== -->
+<div class="cta-banner" id="contact">
+  <div class="cta-banner-inner">
+    <h2>Ready to Take the First Step?</h2>
+    <p>Connect with a compassionate, experienced therapist in Massapequa today. Your mental wellness journey starts with one conversation.</p>
+    <a href="https://marialeenmartorella.com/" class="cta-btn">
+      Schedule Your Session Today →
+    </a>
+  </div>
+</div>
+
+<!-- ===== CONCLUSION ===== -->
+<section class="conclusion-section" id="conclusion">
+  <div class="container">
+    <div class="conclusion-grid">
+      <div class="conclusion-content">
+        <div class="section-label">Conclusion</div>
+        <h2>Begin Your Path to a Healthier, Happier Life</h2>
+        <p>Finding the best therapist in Massapequa can be a life-changing decision. Therapy is not just about solving problems; it is about understanding yourself, improving your mental health, and building a better future for yourself and those around you.</p>
+        <p>With various therapy options available, individuals can choose what suits their needs and lifestyle. Whether it is individual sessions, couples therapy, or online counseling, taking the first step is what matters most.</p>
+        <p>Prioritizing mental health is no longer optional in today's fast-paced world. By seeking professional help, you can create a more balanced, peaceful, and fulfilling life. Every journey begins with a single decision — and that decision could transform everything.</p>
+      </div>
+      <div class="conclusion-aside">
+        <h3>Quick Summary</h3>
+        <ul class="aside-list">
+          <li><span class="arrow">→</span> Individual, couples & family therapy available</li>
+          <li><span class="arrow">→</span> CBT and evidence-based approaches used</li>
+          <li><span class="arrow">→</span> Both online and in-person sessions offered</li>
+          <li><span class="arrow">→</span> Insurance & sliding scale options available</li>
+          <li><span class="arrow">→</span> First session focused on your goals</li>
+          <li><span class="arrow">→</span> 15+ years of professional experience</li>
+          <li><span class="arrow">→</span> 98% client satisfaction rate</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <h3>🌿 MindCare Massapequa</h3>
+        <p>Professional mental wellness therapy services in Massapequa. Compassionate, confidential, and effective care for individuals, couples, and families.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#therapy-types">Individual Therapy</a></li>
+          <li><a href="#therapy-types">Couples Therapy</a></li>
+          <li><a href="#therapy-types">Family Therapy</a></li>
+          <li><a href="#therapy-types">CBT Therapy</a></li>
+          <li><a href="#therapy-types">Online Therapy</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#why-therapy">Why Therapy</a></li>
+          <li><a href="#first-session">First Session</a></li>
+          <li><a href="#cost">Pricing & Access</a></li>
+          <li><a href="#signs">Signs You Need Help</a></li>
+          <li><a href="https://marialeenmartorella.com/">Book Appointment</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 MindCare Massapequa. All rights reserved. | <a href="https://marialeenmartorella.com/">Therapist in Massapequa</a></p>
+      <div class="footer-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Sitemap</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
